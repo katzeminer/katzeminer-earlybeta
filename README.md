@@ -32,7 +32,7 @@ For everyday 24/7 mining, use the <a href="https://github.com/katzeminer/katzemi
 
 ```sh
 tar xf katzeminer-*-linux-x86_64.tar.gz && cd katzeminer
-sudo ./katzeminer -a pearl -o stratum+ssl://POOL:PORT -u YOUR_WALLET -w rig1 --oc-profile v3/balanced:auto --pool-optimize
+sudo ./katzeminer -a pearl -o stratum+ssl://POOL:PORT -u YOUR_WALLET -w rig1 --oc-profile eff:pro --pool-optimize
 ```
 
 [Linux guide](https://katzeminer.com/docs/install-linux.html)
@@ -51,8 +51,8 @@ sudo ./katzeminer -a pearl -o stratum+ssl://POOL:PORT -u YOUR_WALLET -w rig1 --o
 <details>
 <summary><b>HiveOS</b></summary>
 
-1. Flight sheet → miner **Custom** → paste the `.tar.gz` URL from the release page.
-2. Put OC and pool flags in **Extra config arguments** and clear HiveOS OC / AutoFan.
+1. Flight sheet → miner **Custom**, algorithm `pearlhash` → paste the `.tar.gz` URL from the release page.
+2. Put OC and pool flags in **Extra config arguments** and leave the HiveOS OC panel empty (HiveOS AutoFan stays compatible).
 3. To return to stable in shell: `/hive/miners/custom/custom-get <stable URL> -f`.
 
 [Mining OS guide](https://katzeminer.com/docs/hiveos-mmpos.html)
@@ -72,7 +72,7 @@ Replace `YOUR_WALLET` with your address. [Verify downloads](https://katzeminer.c
 <h2 align="center"><img src="https://katzeminer.com/img/github/hashrate.gif" alt="Katze runs in a hamster wheel wired to a graphics card" width="120"><br>Testing &amp; Feedback</h2>
 
 <p align="center">Found a bug, power mismatch, or great hashrate on your card? Tell us.<br>
-Attach your GPU model, NVIDIA driver, OS, flags, and a redacted log (<code>katzeminer send-log</code>) in <a href="https://github.com/katzeminer/katzeminer-earlybeta/issues"><b>Issues</b></a>, <a href="https://discord.gg/jQCkXNqNUA"><b>Discord</b></a>, or <a href="https://t.me/katzeminer_chat"><b>Telegram</b></a>.</p>
+Attach your GPU model, NVIDIA driver, OS, flags, and a live redacted log (<code>katzeminer ctl log &lt;TAG&gt;</code>, or <code>katzeminer send-log &lt;TAG&gt;</code> when stopped) in <a href="https://github.com/katzeminer/katzeminer-earlybeta/issues"><b>Issues</b></a>, <a href="https://discord.gg/jQCkXNqNUA"><b>Discord</b></a>, or <a href="https://t.me/katzeminer_chat"><b>Telegram</b></a>.</p>
 
 <p align="center"><img src="https://katzeminer.com/img/github/devfee.gif" alt="Katze cranks a conveyor that feeds kibble from graphics cards to a miner in a 99 % bowl, then eats a single kibble himself. 1 % devfee" width="300"></p>
 
